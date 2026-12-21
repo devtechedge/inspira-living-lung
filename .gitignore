@@ -1,0 +1,23 @@
+node_modules/
+dist/
+dist-aa3d/
+.vercel
+.env
+.env.*
+!.env.example
+*.log
+test-results/
+playwright-report/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local QA archives & gate output (docs/screenshots holds the curated verified captures)
+/qa/
+
+# Blender intermediate and generated binary artifacts (regenerable from scripts/)
+blender/raw_glb/
+blender/tmp_tex/
+blender/tmp/
+blender/*.blend
+blender/*.blend1

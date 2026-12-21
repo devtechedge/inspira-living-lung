@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-aa3d
+qa
+test-results
+playwright-report
+blender/raw_glb
+blender/tmp_tex
+blender/renders
+docs/screenshots
+*.blend
+*.blend1
+.git
