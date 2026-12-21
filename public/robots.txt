@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://inspira-living-lung.vercel.app/sitemap.xml
