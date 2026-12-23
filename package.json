@@ -3,7 +3,11 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "INSPIRA \u2014 The Living Lung: interactive human respiratory specimen driven by live physiological simulation.",
+  "packageManager": "bun@1.4.4",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "description": "INSPIRA: The Living Lung - interactive human respiratory specimen driven by live physiological simulation.",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
@@ -12,6 +16,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:e2e": "playwright test",
+    "pretest:e2e": "bun run --bun build",
     "validate:manifest": "node scripts/validate-manifest.mjs",
     "gate:aa3d": "node scripts/aa3d-gate.mjs",
     "blender:build": "python scripts/run_blender.py",
@@ -29,18 +34,16 @@
   "devDependencies": {
     "@gltf-transform/core": "^4.2.1",
     "@gltf-transform/extensions": "^4.2.1",
-    "@gltf-transform/functions": "^4.2.1",
     "@playwright/test": "^1.55.0",
     "@types/node": "^22.15.0",
-    "@types/pngjs": "^6.0.5",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
     "@types/three": "0.186.0",
     "@vitejs/plugin-react": "^5.0.0",
     "pngjs": "^7.0.0",
-    "sharp": "^0.34.3",
+    "sharp": "^0.35.6",
     "typescript": "~5.9.2",
     "vite": "^7.1.0",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.12"
   }
 }
