@@ -312,8 +312,6 @@ kbd {
   overflow-y: auto;
   overflow-x: hidden;
   padding: 4px 14px 14px;
-  scrollbar-width: thin;
-  scrollbar-color: rgba(184, 138, 92, 0.4) transparent;
 }
 
 .dock-section {
@@ -1273,4 +1271,40 @@ input[type='range']::-moz-range-thumb {
   .icon-btn {
     min-height: 44px;
   }
+}
+
+/* Quiet overlay scrollbars: the thumb stays hidden until its pane is hovered or focused. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+*:hover,
+*:focus-within {
+  scrollbar-color: rgba(184, 138, 92, 0.55) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: transparent;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background-clip: padding-box;
+}
+
+*:hover::-webkit-scrollbar-thumb,
+*:focus-within::-webkit-scrollbar-thumb {
+  background-color: rgba(184, 138, 92, 0.5);
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(230, 182, 92, 0.78);
 }
