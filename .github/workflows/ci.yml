@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.4
+
+      - name: Install dependencies (frozen lockfile)
+        run: bun install --frozen-lockfile
+
+      - name: Audit production dependencies
+        run: bun audit --production
+
+      - name: Validate GLB manifest & morph target contracts
+        run: bun run validate:manifest
+
+      - name: TypeScript strict typecheck
+        run: bun run typecheck
+
+      - name: Unit tests (physiology & oxygenation)
+        run: bun run test
+
+      - name: Production build
+        run: bun run --bun build
+
+      - name: Offline AA-3D bundle build
+        run: bun run --bun build:aa3d
+
+      - name: Install Playwright Chromium for E2E
+        run: bunx playwright install --with-deps chromium
+
+      - name: Playwright E2E suite (software WebGL2 on Linux runner)
+        env:
+          CHROME_PATH: ""
+        run: bunx playwright test
+
+      - name: Upload Playwright report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          if-no-files-found: ignore
+          retention-days: 7
