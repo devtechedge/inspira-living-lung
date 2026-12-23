@@ -1,0 +1,46 @@
+{
+  "name": "inspira-living-lung",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "INSPIRA \u2014 The Living Lung: interactive human respiratory specimen driven by live physiological simulation.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:aa3d": "tsc --noEmit && node scripts/build-aa3d.mjs",
+    "preview": "vite preview --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "validate:manifest": "node scripts/validate-manifest.mjs",
+    "gate:aa3d": "node scripts/aa3d-gate.mjs",
+    "blender:build": "python scripts/run_blender.py",
+    "optimize:glb": "node scripts/optimize_glb.mjs",
+    "ci": "npm run typecheck && npm run test && npm run validate:manifest && npm run build"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.2.5",
+    "@fontsource/space-grotesk": "^5.2.5",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "0.186.0",
+    "zustand": "^5.0.5"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.2.1",
+    "@gltf-transform/extensions": "^4.2.1",
+    "@gltf-transform/functions": "^4.2.1",
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^22.15.0",
+    "@types/pngjs": "^6.0.5",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "0.186.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "pngjs": "^7.0.0",
+    "sharp": "^0.34.3",
+    "typescript": "~5.9.2",
+    "vite": "^7.1.0",
+    "vitest": "^3.2.4"
+  }
+}
