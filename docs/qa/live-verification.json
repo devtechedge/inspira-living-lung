@@ -1,15 +1,15 @@
 {
-  "verifiedAt": "2026-12-23T23:42:08.779Z",
+  "verifiedAt": "2026-12-23T23:52:05.550Z",
   "baseUrl": "https://inspira-living-lung.vercel.app",
   "httpStatus": 200,
-  "readyMs": 1804,
+  "readyMs": 1735,
   "renderer": "ANGLE (Qualcomm, Qualcomm(R) Adreno(TM) X1-45 GPU (0x37314430) Direct3D11 vs_5_0 ps_5_0, D3D11)",
   "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
-  "meanLum": 24.23,
-  "stdLum": 41.4,
-  "litFraction": 0.1641,
+  "meanLum": 24.29,
+  "stdLum": 41.55,
+  "litFraction": 0.164,
   "framesAtReady": 1,
-  "framesAfter2s": 121,
+  "framesAfter2s": 122,
   "consoleErrors": [],
   "pageErrors": [],
   "failedRequests": [],
@@ -17,7 +17,7 @@
   "e2e": {
     "passed": 9,
     "failed": 0,
-    "durationSeconds": 27.8,
+    "durationSeconds": 24.4,
     "baseUrl": "https://inspira-living-lung.vercel.app"
   },
   "liveCapture": {

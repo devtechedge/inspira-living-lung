@@ -56,9 +56,9 @@ The README uses five of those captures plus the social card. The social card is 
 Verified against **https://inspira-living-lung.vercel.app** after the final deployment:
 
 - **Root document:** HTTP 200, public, with canonical URL, Open Graph and Twitter metadata, the branded SVG favicon and the apple-touch icon.
-- **Playwright suite:** **9 / 9 passed in 27.8 s** with `E2E_BASE_URL=https://inspira-living-lung.vercel.app`.
+- **Playwright suite:** **9 / 9 passed in 24.4 s** with `E2E_BASE_URL=https://inspira-living-lung.vercel.app`.
 - **Live visual capture:** 16 / 16 frames, 0 console errors, 0 page errors.
-- **Live WebGL smoke at 1920x1080:** ready in 1,804 ms; 1 frame at ready and 121 frames 2 s later; screenshot mean luminance 24.23, std 41.40, lit fraction 0.1641; 0 console errors, 0 page errors, 0 failed requests, 0 external requests.
+- **Live WebGL smoke at 1920x1080:** ready in 1,735 ms; 1 frame at ready and 122 frames 2 s later; screenshot mean luminance 24.29, std 41.55, lit fraction 0.1640; 0 console errors, 0 page errors, 0 failed requests, 0 external requests.
 - **Headers on `/`:** CSP, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy`, `Cross-Origin-Opener-Policy: same-origin`, `Cross-Origin-Resource-Policy: same-origin`, and HSTS are present.
 - **CSP:** the first live run failed four tests because Vite inlines some font subsets as `data:` fonts. The policy now allows `font-src 'self' data:`; the suite re-ran green.
 - **Caching:** a hashed `/static/*.js` file returns `Cache-Control: public, max-age=31536000, immutable`; `/` and `/assets/*.glb` return `public, max-age=0, must-revalidate`. `/assets/manifest.json` is also revalidated.
