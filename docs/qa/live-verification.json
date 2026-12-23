@@ -1,0 +1,15 @@
+{
+  "verifiedAt": "2026-12-23T22:30:15.176Z",
+  "baseUrl": "https://inspira-living-lung.vercel.app",
+  "readyMs": 8163,
+  "httpStatus": 200,
+  "renderer": "ANGLE (Qualcomm, Qualcomm(R) Adreno(TM) X1-45 GPU (0x37314430) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "meanLum": 24,
+  "stdLum": 41.45,
+  "litFraction": 0.2036,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "externalRequests": []
+}

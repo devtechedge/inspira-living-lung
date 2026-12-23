@@ -13,7 +13,7 @@ __pycache__/
 .DS_Store
 
 # Local QA archives & gate output (docs/screenshots holds the curated verified captures)
-qa/
+/qa/
 
 # Blender intermediate and generated binary artifacts (regenerable from scripts/)
 blender/raw_glb/
