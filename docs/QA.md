@@ -46,6 +46,17 @@ Four distinct inspection-and-refinement cycles were run, inspecting real WebGL s
    - PowerShell: `$env:E2E_BASE_URL="https://inspira-living-lung.vercel.app"; ./node_modules/.bin/playwright test`
 3. When `E2E_BASE_URL` is set, `playwright.config.ts` skips the local `webServer` and hits the remote origin directly.
 
+## Live production verification
+
+Verified against the deployed Vercel production URL **https://inspira-living-lung.vercel.app**:
+
+- Root document: `HTTP 200` (public, no deployment-protection wall).
+- Full Playwright suite against `E2E_BASE_URL=https://inspira-living-lung.vercel.app`: **8 / 8 passed (31.0 s)** — boot, FVC, bronchospasm + bronchodilator rescue, fibrosis, pneumothorax + chest drain, altitude hypoxemia, camera/optics/keyboard/audio/placard interactions, and mobile 390×844 tabs/sheets.
+- Live WebGL smoke check (1920×1080, hardware Adreno X1-45 via ANGLE D3D11):
+  - Non-blank render (`meanLum = 24.0`, `stdLum = 41.45`, lit fraction `0.2036`), screenshot visually inspected (`qa/live-production.png`).
+  - **0 console errors, 0 page errors, 0 failed/HTTP ≥400 requests, 0 external network requests** (all scripts, fonts, and GLBs loaded from the same origin).
+  - Full machine-readable report: [`docs/qa/live-verification.json`](./qa/live-verification.json).
+
 ## Disclaimer
 
 The local AA-3D pre-flight gate is an **unofficial** self-check inspired by publicly described AA-3D v2 submission rules (self-contained static bundle, WebGPU-disabled startup, frame-count liveness, non-blank canvas, silent-until-gesture audio, clean console/network, no authoring-tool names). Passing it does **not** constitute an official Artificial Analysis evaluation or score.

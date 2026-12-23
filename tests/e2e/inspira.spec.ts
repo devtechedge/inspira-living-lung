@@ -37,9 +37,15 @@ test.describe('INSPIRA live cardiorespiratory specimen', () => {
     expect(st.audioStatus).toBe('locked');
 
     const f0 = st.frames;
-    await page.waitForTimeout(2000);
+    // On CPU software rasterizers (e.g. Linux CI SwiftShader) frame rate is a few FPS,
+    // so assert monotonic frame liveness rather than a hardware-GPU frame rate floor.
+    await page.waitForFunction(
+      (prev) => (window as any).__INSPRIA__.getState().frames >= prev + 3,
+      f0,
+      { timeout: 30000 },
+    );
     const st2 = await qa(page, 'api.getState()');
-    expect(st2.frames).toBeGreaterThan(f0 + 10);
+    expect(st2.frames).toBeGreaterThanOrEqual(f0 + 3);
     expect(errors).toEqual([]);
   });
 

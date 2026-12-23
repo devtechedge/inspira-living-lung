@@ -1,5 +1,7 @@
 # INSPIRA — The Living Lung
 
+[![CI](https://github.com/devtechedge/inspira-living-lung/actions/workflows/ci.yml/badge.svg)](https://github.com/devtechedge/inspira-living-lung/actions/workflows/ci.yml)
+
 An interactive, live-rendered 3D human respiratory specimen. Five fissure-separated lung lobes, a 12-generation bronchial tree with vertex-weighted smooth-muscle constriction, pulmonary vasculature, a beating heart with coronary vessels, a costovertebral-pivoted rib cage, a muscular double-dome diaphragm, and a satellite alveolar acinus with capillary loops and gas-exchange particles — all driven in real time by a **deterministic 120 Hz two-compartment physiological simulator** in the browser.
 
 **Live deployment:** https://inspira-living-lung.vercel.app
