@@ -1,0 +1,165 @@
+{
+  "timestamp": "2026-12-23T23:47:40.995Z",
+  "origin": "local static server",
+  "passed": true,
+  "checks": [
+    {
+      "name": "index.html exists at bundle root",
+      "pass": true,
+      "detail": "dist-aa3d"
+    },
+    {
+      "name": "No symlinks in bundle",
+      "pass": true,
+      "detail": "55 regular files"
+    },
+    {
+      "name": "Bundle size <= 500 MiB",
+      "pass": true,
+      "detail": "12.94 MiB"
+    },
+    {
+      "name": "Zero AI/tool/authoring-tool names in shipped code/markup",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Visible loading overlay/canvas on initial load",
+      "pass": true,
+      "detail": "495 ms after navigation"
+    },
+    {
+      "name": "No fullscreen or help dialog auto-opened on load",
+      "pass": true,
+      "detail": {
+        "fullscreen": false,
+        "modalOpen": false,
+        "audioContextsCreated": 0
+      }
+    },
+    {
+      "name": "AudioContext not created before first user gesture (silent by default)",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "First frame < 30 s (WebGPU disabled)",
+      "pass": true,
+      "detail": {
+        "firstFrameWallMs": 4238,
+        "rendererInfo": {
+          "renderer": "ANGLE (Qualcomm, Qualcomm(R) Adreno(TM) X1-45 GPU (0x37314430) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "vendor": "Google Inc. (Qualcomm)",
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "firstFrameMs": 2990.8000000002794
+        },
+        "navWaitMs": 4307
+      }
+    },
+    {
+      "name": "Scene reports rising frame count and running time (3s -> 13s)",
+      "pass": true,
+      "detail": {
+        "frames3": 185,
+        "frames13": 802,
+        "framesDelta": 617,
+        "elapsedDelta": 10.28
+      }
+    },
+    {
+      "name": ">= 100 frames rendered between 3 s and 13 s",
+      "pass": true,
+      "detail": {
+        "framesDelta": 617,
+        "approxFps": 60
+      }
+    },
+    {
+      "name": "Max rAF pause < 5 s (3\u201313 s window)",
+      "pass": true,
+      "detail": {
+        "windowMaxMs": 19,
+        "startupMaxMs": 2989
+      }
+    },
+    {
+      "name": "Canvas non-blank at 3 s",
+      "pass": true,
+      "detail": {
+        "meanLum": 24.44,
+        "stdLum": 41.71,
+        "litFraction": 0.153,
+        "pixels": 2073600
+      }
+    },
+    {
+      "name": "Canvas non-blank at 13 s",
+      "pass": true,
+      "detail": {
+        "meanLum": 24.57,
+        "stdLum": 41.95,
+        "litFraction": 0.154,
+        "pixels": 2073600
+      }
+    },
+    {
+      "name": "Silent before gesture, Web Audio unlocks on gesture",
+      "pass": true,
+      "detail": {
+        "preGestureAudio": "locked",
+        "postGestureAudio": {
+          "acCreated": 1,
+          "status": "running"
+        }
+      }
+    },
+    {
+      "name": "Resize-safe canvas backing store updates",
+      "pass": true,
+      "detail": {
+        "w": 1920,
+        "h": 1080,
+        "frames": 924
+      }
+    },
+    {
+      "name": "No AI/model/authoring-tool names in visible page text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Zero console errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Zero uncaught page errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Zero failed HTTP requests",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Zero external network requests (fully self-contained)",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Zero WebGL shader compile/validation errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "rendererInfo": {
+    "renderer": "ANGLE (Qualcomm, Qualcomm(R) Adreno(TM) X1-45 GPU (0x37314430) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vendor": "Google Inc. (Qualcomm)",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "firstFrameMs": 2990.8000000002794
+  },
+  "_note": "Sanitized copy of the local gate report; absolute machine paths and ephemeral origin removed. Unofficial local pre-flight, not an official score."
+}

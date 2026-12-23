@@ -1,0 +1,48 @@
+{
+  "verifiedAt": "2026-12-23T23:42:08.779Z",
+  "baseUrl": "https://inspira-living-lung.vercel.app",
+  "httpStatus": 200,
+  "readyMs": 1804,
+  "renderer": "ANGLE (Qualcomm, Qualcomm(R) Adreno(TM) X1-45 GPU (0x37314430) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "meanLum": 24.23,
+  "stdLum": 41.4,
+  "litFraction": 0.1641,
+  "framesAtReady": 1,
+  "framesAfter2s": 121,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "externalRequests": [],
+  "e2e": {
+    "passed": 9,
+    "failed": 0,
+    "durationSeconds": 27.8,
+    "baseUrl": "https://inspira-living-lung.vercel.app"
+  },
+  "liveCapture": {
+    "frames": 16,
+    "consoleErrors": 0,
+    "pageErrors": 0
+  },
+  "headers": {
+    "contentSecurityPolicy": true,
+    "xContentTypeOptions": "nosniff",
+    "xFrameOptions": "DENY",
+    "referrerPolicy": "strict-origin-when-cross-origin",
+    "permissionsPolicy": true,
+    "crossOriginOpenerPolicy": "same-origin",
+    "crossOriginResourcePolicy": "same-origin",
+    "strictTransportSecurity": true
+  },
+  "cache": {
+    "hashedStatic": "public, max-age=31536000, immutable",
+    "root": "public, max-age=0, must-revalidate",
+    "assets": "public, max-age=0, must-revalidate"
+  },
+  "missingAssetStatus": 404,
+  "socialPreview": {
+    "bytes": 393145,
+    "sha256": "6390e4c151216382f68b9be1637dfd12ab3c284e9b67515df358c36061b741a2"
+  }
+}
