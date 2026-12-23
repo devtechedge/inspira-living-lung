@@ -17,11 +17,13 @@ export default defineConfig({
   },
   fullyParallel: false,
   workers: 1,
-  reporter: [['list']],
+  reporter: [['list'], ['html', { outputFolder: 'playwright-report', open: 'never' }]],
   use: {
     baseURL: EXTERNAL_URL || 'http://127.0.0.1:4173',
     viewport: { width: 1600, height: 1000 },
     headless: true,
+    trace: 'retain-on-failure',
+    screenshot: 'only-on-failure',
     launchOptions: {
       ...(executablePath ? { executablePath } : {}),
       args: gpuArgs,
@@ -32,7 +34,7 @@ export default defineConfig({
     : {
         command: process.platform === 'win32' ? 'bun run --bun vite preview --port 4173 --strictPort' : 'npm run preview',
         url: 'http://127.0.0.1:4173',
-        reuseExistingServer: true,
+        reuseExistingServer: false,
         timeout: 60000,
       },
 });
