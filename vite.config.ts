@@ -12,6 +12,7 @@ export default defineConfig({
   build: {
     target: 'es2022',
     sourcemap: false,
+    assetsDir: 'static',
     chunkSizeWarningLimit: 1800,
     rollupOptions: {
       output: {
