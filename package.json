@@ -28,7 +28,7 @@
     "@fontsource/space-grotesk": "^5.2.5",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "three": "0.186.0",
+    "three": "0.187.0",
     "zustand": "^5.0.5"
   },
   "devDependencies": {
@@ -38,7 +38,7 @@
     "@types/node": "^22.15.0",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
-    "@types/three": "0.186.0",
+    "@types/three": "0.187.0",
     "@vitejs/plugin-react": "^5.0.0",
     "pngjs": "^7.0.0",
     "sharp": "^0.35.6",
