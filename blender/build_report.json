@@ -1,0 +1,35 @@
+{
+  "seed": 42017,
+  "blender_version": "5.3.1",
+  "elapsedSeconds": 39.52,
+  "totalEstimatedTriangles": 305519,
+  "lobePolygons": {
+    "Lung_R_Upper": 3438,
+    "Lung_R_Middle": 1402,
+    "Lung_R_Lower": 3908,
+    "Lung_L_Upper": 4069,
+    "Lung_L_Lower": 4497
+  },
+  "glbs": {
+    "thorax.glb": {
+      "triangles": 87149,
+      "rawBytes": 11743880
+    },
+    "airways.glb": {
+      "triangles": 106838,
+      "rawBytes": 9314688
+    },
+    "vasculature.glb": {
+      "triangles": 3544,
+      "rawBytes": 1496736
+    },
+    "acinus.glb": {
+      "triangles": 102580,
+      "rawBytes": 12627912
+    },
+    "props.glb": {
+      "triangles": 5408,
+      "rawBytes": 3818744
+    }
+  }
+}

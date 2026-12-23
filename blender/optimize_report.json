@@ -1,0 +1,61 @@
+{
+  "totalBytes": 11275892,
+  "totalTris": 305519,
+  "summary": {
+    "thorax.glb": {
+      "bytes": 3873468,
+      "MiB": 3.694,
+      "triangles": 87149,
+      "nodeCount": 16,
+      "missingExpected": [],
+      "hasWebP": true,
+      "hasVertexColors": false,
+      "morphMeshCount": 7,
+      "generator": "inspira-procedural-pipeline"
+    },
+    "airways.glb": {
+      "bytes": 3768720,
+      "MiB": 3.594,
+      "triangles": 106838,
+      "nodeCount": 5,
+      "missingExpected": [],
+      "hasWebP": true,
+      "hasVertexColors": true,
+      "morphMeshCount": 0,
+      "generator": "inspira-procedural-pipeline"
+    },
+    "vasculature.glb": {
+      "bytes": 143180,
+      "MiB": 0.137,
+      "triangles": 3544,
+      "nodeCount": 3,
+      "missingExpected": [],
+      "hasWebP": true,
+      "hasVertexColors": false,
+      "morphMeshCount": 0,
+      "generator": "inspira-procedural-pipeline"
+    },
+    "acinus.glb": {
+      "bytes": 2992864,
+      "MiB": 2.854,
+      "triangles": 102580,
+      "nodeCount": 28,
+      "missingExpected": [],
+      "hasWebP": true,
+      "hasVertexColors": false,
+      "morphMeshCount": 0,
+      "generator": "inspira-procedural-pipeline"
+    },
+    "props.glb": {
+      "bytes": 497660,
+      "MiB": 0.475,
+      "triangles": 5408,
+      "nodeCount": 13,
+      "missingExpected": [],
+      "hasWebP": true,
+      "hasVertexColors": false,
+      "morphMeshCount": 0,
+      "generator": "inspira-procedural-pipeline"
+    }
+  }
+}

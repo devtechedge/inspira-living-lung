@@ -1,0 +1,9 @@
+{
+  "note": "Offline Cycles CPU reference renders \u2014 not used in live runtime.",
+  "timingsSeconds": {
+    "01_overview_hero.png": 18.1,
+    "02_bronchial_tree_closeup.png": 29.8,
+    "03_alveolar_acinus_macro.png": 46.8,
+    "04_fluorescence_palette_reference.png": 38.9
+  }
+}
